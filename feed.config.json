@@ -1,0 +1,141 @@
+{
+  "apiLevel": 15,
+  "sources": [
+    {
+      "name": "atmoomen",
+      "url": "https://raw.githubusercontent.com/AtmoOmen/DalamudPlugins/main/pluginmaster.json"
+    },
+    {
+      "name": "qiong",
+      "url": "https://raw.githubusercontent.com/QiongHHHZZZ/DalamudPlugins/main/pluginmaster.json"
+    },
+    {
+      "name": "niguang",
+      "url": "https://raw.githubusercontent.com/NiGuangOwO/DalamudPlugins/main/pluginmaster.json"
+    },
+    {
+      "name": "redasteroid",
+      "url": "https://raw.githubusercontent.com/RedAsteroid/DalamudPlugins/main/pluginmaster.json"
+    },
+    {
+      "name": "meowrs",
+      "url": "https://plogon.meowrs.com/cn"
+    },
+    {
+      "name": "flyrio",
+      "url": "https://raw.githubusercontent.com/flyrio/TargetSelector/refs/heads/main/TargetSelector.json"
+    },
+    {
+      "name": "whswa",
+      "url": "https://raw.githubusercontent.com/Whswa-river/PluginRepo/main/plugins.json"
+    },
+    {
+      "name": "missfisher",
+      "url": "https://raw.githubusercontent.com/BlackCleaverLoli/MissFisher/refs/heads/main/MissFisher.json"
+    },
+    {
+      "name": "nightmarexiv",
+      "url": "https://github.com/NightmareXIV/MyDalamudPlugins/raw/main/pluginmaster.json"
+    },
+    {
+      "name": "grindless",
+      "url": "https://grindless.pages.dev/repo.json"
+    },
+    {
+      "name": "combatreborn",
+      "url": "https://repo.combatreborn.com/"
+    },
+    {
+      "name": "puni-ment",
+      "url": "https://love.puni.sh/ment.json"
+    },
+    {
+      "name": "puni-erdelf",
+      "url": "https://puni.sh/api/repository/erdelf"
+    },
+    {
+      "name": "puni-veyn",
+      "url": "https://puni.sh/api/repository/veyn"
+    },
+    {
+      "name": "dailyroutines-d17",
+      "url": "https://gh.atmoomen.top/raw.githubusercontent.com/Dalamud-DailyRoutines/PluginDistD17/main/pluginmaster.json"
+    }
+  ],
+  "pinned": [
+    {
+      "Author": "Loskh",
+      "Name": "DCTravelerX",
+      "InternalName": "DCTravelerX",
+      "AssemblyVersion": "0.3.5.0",
+      "Description": "在选择角色界面, 右键对应角色, 即可进行超域旅行\n需要使用 XIVLauncherCN (Soil) 启动并登录游戏",
+      "Punchline": "FF14 国服游戏内跨大区插件",
+      "ApplicableVersion": "any",
+      "RepoUrl": "https://github.com/Dalamud-DailyRoutines/DCTraveler",
+      "Tags": [
+        "跨大区",
+        "数据中心"
+      ],
+      "DalamudApiLevel": 15,
+      "LoadPriority": 0,
+      "AcceptsFeedback": true,
+      "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DCTraveler/releases/download/0.3.5.0/latest.zip",
+      "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DCTraveler/releases/download/0.3.5.0/latest.zip"
+    }
+  ],
+  "pick": {
+    "AntiAfkKick-Dalamud": "meowrs",
+    "Artisan": "qiong",
+    "AutoFateGrind": "grindless",
+    "AutoDuty": "puni-erdelf",
+    "AutomaticHunting": "whswa",
+    "AutoRetainer": "puni-ment",
+    "BOCCHI": "niguang",
+    "BossModReborn": "niguang",
+    "DailyRoutines": "atmoomen",
+    "DalamudMCP": "niguang",
+    "GatherBuddyReborn": "atmoomen",
+    "ICE": "qiong",
+    "LazyLoot": "niguang",
+    "Lifestream": "niguang",
+    "MissFisher": "missfisher",
+    "Questionable": "puni-ment",
+    "RotationSolver": "combatreborn",
+    "SkipCutscene": "meowrs",
+    "Stylist": "nightmarexiv",
+    "TextAdvance": "redasteroid",
+    "vnavmesh": "puni-veyn",
+    "YesAlready": "redasteroid",
+    "WondrousTailsSolver": "flyrio",
+    "AutoFollow": "flyrio",
+    "Phantom": "flyrio"
+  },
+  "include": [
+    "AntiAfkKick-Dalamud",
+    "Artisan",
+    "AutoFateGrind",
+    "AutoDuty",
+    "AutomaticHunting",
+    "AutoRetainer",
+    "BOCCHI",
+    "BossModReborn",
+    "DailyRoutines",
+    "DalamudMCP",
+    "DCTravelerX",
+    "GatherBuddyReborn",
+    "ICE",
+    "LazyLoot",
+    "Lifestream",
+    "MissFisher",
+    "Questionable",
+    "RotationSolver",
+    "SkipCutscene",
+    "Stylist",
+    "TextAdvance",
+    "vnavmesh",
+    "YesAlready",
+    "WondrousTailsSolver",
+    "AutoFollow",
+    "Phantom"
+  ]
+}
