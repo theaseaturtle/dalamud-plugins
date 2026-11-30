@@ -118,7 +118,37 @@ def main() -> int:
 
     print(f"wrote {OUTPUT.name}: {len(out)} plugins, DalamudApiLevel={api_level_wanted}")
     print("\n".join(report))
+
+    if cfg.get("englishFeed"):
+        upstream = {k.lower(): v.rstrip("/").lower() for k, v in cfg.get("upstream", {}).items()}
+        english: list[dict] = []
+        skipped: list[str] = []
+        for name, entry in chosen.items():
+            want = upstream.get(name.lower())
+            if not want:
+                continue
+            have = (entry.get("RepoUrl") or "").rstrip("/").lower()
+            if have == want:
+                continue  # already the official build
+            candidates = [
+                e
+                for src in order
+                for e in by_source.get(src, [])
+                if (e.get("InternalName") or "").lower() == name.lower()
+                and api_level(e) == api_level_wanted
+                and (e.get("RepoUrl") or "").rstrip("/").lower() == want
+            ]
+            if not candidates:
+                skipped.append(name)
+                continue
+            best = max(candidates, key=lambda e: tuple(int(x) for x in str(e["AssemblyVersion"]).split(".") if x.isdigit()))
             english.append(clean(best))
+        english.sort(key=lambda e: (e.get("Name") or "").casefold())
+        EN_OUTPUT.write_text(json.dumps(english, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"wrote {EN_OUTPUT.name}: {len(english)} official builds "
+              f"({', '.join(e['InternalName'] for e in english)})")
+        if skipped:
+            print(f"  no official build in any configured source: {', '.join(skipped)}")
     if missing:
         print(f"\nMISSING ({len(missing)}): " + ", ".join(missing), file=sys.stderr)
         return 1
