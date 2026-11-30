@@ -1,34 +1,6 @@
 {
   "apiLevel": 15,
   "englishFeed": true,
-  "upstream": {
-    "AntiAfkKick-Dalamud": "https://github.com/NightmareXIV/AntiAfkKick",
-    "Artisan": "https://github.com/PunishXIV/Artisan",
-    "AutoDuty": "https://github.com/erdelf/AutoDuty",
-    "AutoRetainer": "https://github.com/PunishXIV/AutoRetainer",
-    "BOCCHI": "https://github.com/OhKannaDuh/BOCCHI",
-    "BossModReborn": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "GatherBuddyReborn": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
-    "ICE": "https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration",
-    "LazyLoot": "https://github.com/PunishXIV/LazyLoot",
-    "Lifestream": "https://github.com/NightmareXIV/Lifestream",
-    "Questionable": "https://github.com/PunishXIV/Questionable",
-    "RotationSolver": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
-    "SkipCutscene": "https://github.com/a08381/Dalamud.SkipCutscene",
-    "TextAdvance": "https://github.com/NightmareXIV/TextAdvance",
-    "vnavmesh": "https://github.com/awgil/ffxiv_navmesh",
-    "YesAlready": "https://github.com/PunishXIV/YesAlready",
-    "WondrousTailsSolver": "https://github.com/MidoriKami/EzWondrousTails",
-    "AutoFateGrind": "https://github.com/XeldarAlz/FFXIV-AutoFATEGrind",
-    "AutomaticHunting": "https://github.com/Whswa-river/River",
-    "DailyRoutines": "https://github.com/Dalamud-DailyRoutines/DailyRoutines",
-    "DalamudMCP": "https://github.com/NiGuangOwO/DalamudMCP",
-    "DCTravelerX": "https://github.com/Dalamud-DailyRoutines/DCTraveler",
-    "Stylist": "https://github.com/NightmareXIV/Stylist",
-    "AutoFollow": "https://github.com/wang3x/AutoFollow",
-    "Phantom": "https://github.com/anmili2022/Phantom",
-    "MissFisher": "https://github.com/BlackCleaverLoli/MissFisher"
-  },
   "sources": [
     {
       "name": "atmoomen",
@@ -120,7 +92,7 @@
     "AutomaticHunting": "whswa",
     "AutoRetainer": "puni-ment",
     "BOCCHI": "niguang",
-    "BossModReborn": "combatreborn",
+    "BossModReborn": "niguang",
     "DailyRoutines": "atmoomen",
     "DalamudMCP": "niguang",
     "GatherBuddyReborn": "atmoomen",
@@ -206,7 +178,22 @@
     "Phantom",
     "MissFisher"
   ],
-  "officialSources": {
-    "vnavmesh": "puni-veyn"
+  "officialSource": {
+    "AntiAfkKick-Dalamud": "nightmarexiv",
+    "Artisan": "puni-ment",
+    "AutoDuty": "puni-erdelf",
+    "AutoRetainer": "puni-ment",
+    "BOCCHI": "pinned",
+    "BossModReborn": "combatreborn",
+    "GatherBuddyReborn": "combatreborn",
+    "LazyLoot": "puni-ment",
+    "Lifestream": "nightmarexiv",
+    "Questionable": "puni-ment",
+    "RotationSolver": "combatreborn",
+    "Stylist": "nightmarexiv",
+    "TextAdvance": "nightmarexiv",
+    "vnavmesh": "puni-veyn",
+    "YesAlready": "puni-ment",
+    "AutoFateGrind": "grindless"
   }
 }

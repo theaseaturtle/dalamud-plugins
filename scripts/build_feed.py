@@ -115,30 +115,19 @@ def main() -> int:
         chosen_src[name] = src
         report.append(f"  {name:22} {entry['AssemblyVersion']:>14}  <- {src}")
 
-    up = {k.lower(): v.rstrip("/").lower() for k, v in cfg.get("upstream", {}).items()}
-    aliases = {k.lower(): v for k, v in cfg.get("officialSources", {}).items()}
+    official_src = {k.lower(): v for k, v in cfg.get("officialSource", {}).items()}
     cn_native = {n.lower() for n in cfg.get("cnNative", [])}
     pinned = {e["InternalName"].lower(): clean(e) for e in cfg.get("pinnedEn", [])}
 
     def vt(entry):
         return tuple(int(x) for x in str(entry["AssemblyVersion"]).split(".") if x.isdigit())
 
-    def is_official(name, entry, src):
-        if aliases.get(name.lower()) == src:
-            return True
-        want = up.get(name.lower())
-        return bool(want) and (entry.get("RepoUrl") or "").rstrip("/").lower() == want
-
-    def official_entry(name):
-        if name.lower() in pinned:
-            return dict(pinned[name.lower()])
-        want = up.get(name.lower())
-        if not want:
-            return None
-        cands = [e for s in order for e in by_source.get(s, [])
+    def from_source(src_name, name):
+        if src_name == "pinned":
+            return dict(pinned[name.lower()]) if name.lower() in pinned else None
+        cands = [e for e in by_source.get(src_name, [])
                  if (e.get("InternalName") or "").lower() == name.lower()
-                 and api_level(e) == api_level_wanted
-                 and (e.get("RepoUrl") or "").rstrip("/").lower() == want]
+                 and api_level(e) == api_level_wanted]
         if not cands:
             return None
         return clean(max(cands, key=vt))
@@ -150,26 +139,28 @@ def main() -> int:
         entry = chosen.get(name)
         if not entry:
             continue
-        official = is_official(name, entry, chosen_src.get(name, ""))
+        src = chosen_src.get(name, "")
+        off = official_src.get(name.lower())
         if name.lower() in cn_native:
             e = dict(entry)
             e["Name"] = f'{e["Name"]}（官方中文版）'
             cn_lib.append(e)
             continue
-        if not official:
+        if off:
+            oe = from_source(off, name)
+            if oe:
+                oe["Name"] = f'{oe["Name"]}（官方原版）'
+                en_lib.append(oe)
+        if src != off:
             e = dict(entry)
             e["Name"] = f'{e["Name"]}（汉化版）'
             cn_lib.append(e)
-            oe = official_entry(name)
-            if not oe:
+            if not off:
                 no_official.append(name)
-                continue
-            oe["Name"] = f'{oe["Name"]}（官方原版）'
-            en_lib.append(oe)
-            continue
-        oe = official_entry(name) or dict(entry)
-        oe["Name"] = f'{oe["Name"]}（官方原版）'
-        en_lib.append(oe)
+        elif not off:
+            e = dict(entry)
+            e["Name"] = f'{e["Name"]}（官方原版）'
+            en_lib.append(e)
 
     def dump(entries, path):
         entries.sort(key=lambda e: (e.get("Name") or "").casefold())
@@ -182,10 +173,16 @@ def main() -> int:
     covered = {e["InternalName"].lower() for e in cn_lib} | {e["InternalName"].lower() for e in en_lib}
     lacking = [n for n in include if n.lower() not in covered]
     if no_official:
-        print(f"  localized plugins without an official build: {no_official}")
+        print(f"  localized without an official build: {no_official}")
     if lacking:
         print(f"  NOT COVERED: {lacking}", file=sys.stderr)
         return 1
+    if missing:
+        print(f"\nMISSING ({len(missing)}): " + ", ".join(missing), file=sys.stderr)
+        return 1
+    return 0
+
+
     if missing:
         print(f"\nMISSING ({len(missing)}): " + ", ".join(missing), file=sys.stderr)
         return 1

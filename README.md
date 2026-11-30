@@ -2,7 +2,7 @@
 
 Dalamud → 设置 → 实验性 → 自定义插件仓库，添加两个地址：
 
-**中文库**（汉化分支 + 中文原生插件，15 条）
+**中文库**（汉化分支 + 中文原生插件，17 条）
 
 ```
 https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaster.json
@@ -22,7 +22,9 @@ https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaste
 | （汉化版） | 第三方汉化 / 国服分支构建 |
 | （官方中文版） | 上游本身只发布中文版本 |
 
-两库同时启用时，有汉化分支的插件会显示两行，装哪个用哪个，插件配置保留、不需要先卸载。`ICE`、`SkipCutscene`、`天书概率助手` 的上游没有可下载的官方构建，因此只有中文库一行；`AutoDuty`、`AutoRetainer`、`BossMod Reborn` 等 11 个插件没有汉化分支，只存在于英文原版库。
+两库同时启用时，有汉化分支的插件会显示两行，装哪个用哪个，插件配置保留、不需要先卸载。`ICE`、`SkipCutscene`、`天书概率助手` 的上游没有可下载的官方构建，因此只有中文库一行；`AutoDuty`、`AutoRetainer`、`Rotation Solver Reborn` 等 9 个插件没有汉化分支，只存在于英文原版库。
+
+注意 `BossMod Reborn`、`LazyLoot`：CombatReborn / Puni 的官方构建是英文，中文版来自 NiGuangOwO、AtmoOmen 的重打包（版本号相同，字符串已汉化），所以两个库里各有一行，别把中文版当成官方原版。
 
 ## 收录的插件
 
