@@ -18,7 +18,16 @@
     "TextAdvance": "https://github.com/NightmareXIV/TextAdvance",
     "vnavmesh": "https://github.com/awgil/ffxiv_navmesh",
     "YesAlready": "https://github.com/PunishXIV/YesAlready",
-    "WondrousTailsSolver": "https://github.com/MidoriKami/EzWondrousTails"
+    "WondrousTailsSolver": "https://github.com/MidoriKami/EzWondrousTails",
+    "AutoFateGrind": "https://github.com/XeldarAlz/FFXIV-AutoFATEGrind",
+    "AutomaticHunting": "https://github.com/Whswa-river/River",
+    "DailyRoutines": "https://github.com/Dalamud-DailyRoutines/DailyRoutines",
+    "DalamudMCP": "https://github.com/NiGuangOwO/DalamudMCP",
+    "DCTravelerX": "https://github.com/Dalamud-DailyRoutines/DCTraveler",
+    "Stylist": "https://github.com/NightmareXIV/Stylist",
+    "AutoFollow": "https://github.com/wang3x/AutoFollow",
+    "Phantom": "https://github.com/anmili2022/Phantom",
+    "MissFisher": "https://github.com/BlackCleaverLoli/MissFisher"
   },
   "sources": [
     {
@@ -187,5 +196,17 @@
       "DownloadLinkInstall": "https://github.com/OhKannaDuh/BOCCHI/releases/download/4.4.0.3/latest.zip",
       "DownloadLinkUpdate": "https://github.com/OhKannaDuh/BOCCHI/releases/download/4.4.0.3/latest.zip"
     }
-  ]
+  ],
+  "cnNative": [
+    "DailyRoutines",
+    "DalamudMCP",
+    "DCTravelerX",
+    "AutomaticHunting",
+    "AutoFollow",
+    "Phantom",
+    "MissFisher"
+  ],
+  "officialSources": {
+    "vnavmesh": "puni-veyn"
+  }
 }

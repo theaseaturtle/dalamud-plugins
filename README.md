@@ -1,20 +1,28 @@
 # Dalamud 个人插件库
 
-插件库地址（Dalamud → 设置 → 实验性 → 自定义插件仓库）：
+Dalamud → 设置 → 实验性 → 自定义插件仓库，添加两个地址：
 
-**主库（日常用，汉化 / 国服构建优先）**
+**中文库**（汉化分支 + 中文原生插件，15 条）
 
 ```
 https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaster.json
 ```
 
-**原版库（官方英文构建，仅在汉化版坏了时切换）**
+**英文原版库**（上游官方构建，16 条）
 
 ```
 https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaster-en.json
 ```
 
-两个库都加上后，同一个插件会显示两行，带 `(官方原版)` 的那行来自原版库。点哪一行的安装就用哪个版本，配置与设置保留，不需要先卸载。原版库只收录和主库版本不同的插件，目前是 AntiAfkKick、Artisan、BOCCHI、GatherBuddy Reborn、TextAdvance；ICE、SkipCutscene、天书概率助手 的上游没有发布可用的插件条目，暂时无法提供原版。
+两个库合计覆盖 26 个插件。条目名后的后缀说明来源：
+
+| 后缀 | 含义 |
+|---|---|
+| （官方原版） | 上游作者的官方构建，均来自英文原版库 |
+| （汉化版） | 第三方汉化 / 国服分支构建 |
+| （官方中文版） | 上游本身只发布中文版本 |
+
+两库同时启用时，有汉化分支的插件会显示两行，装哪个用哪个，插件配置保留、不需要先卸载。`ICE`、`SkipCutscene`、`天书概率助手` 的上游没有可下载的官方构建，因此只有中文库一行；`AutoDuty`、`AutoRetainer`、`BossMod Reborn` 等 11 个插件没有汉化分支，只存在于英文原版库。
 
 ## 收录的插件
 
