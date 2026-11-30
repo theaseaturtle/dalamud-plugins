@@ -2,9 +2,19 @@
 
 插件库地址（Dalamud → 设置 → 实验性 → 自定义插件仓库）：
 
+**主库（日常用，汉化 / 国服构建优先）**
+
 ```
 https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaster.json
 ```
+
+**原版库（官方英文构建，仅在汉化版坏了时切换）**
+
+```
+https://raw.githubusercontent.com/theaseaturtle/dalamud-plugins/main/pluginmaster-en.json
+```
+
+两个库都加上后，同一个插件会显示两行，带 `(官方原版)` 的那行来自原版库。点哪一行的安装就用哪个版本，配置与设置保留，不需要先卸载。原版库只收录和主库版本不同的插件，目前是 AntiAfkKick、Artisan、BOCCHI、GatherBuddy Reborn、TextAdvance；ICE、SkipCutscene、天书概率助手 的上游没有发布可用的插件条目，暂时无法提供原版。
 
 ## 收录的插件
 

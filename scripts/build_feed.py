@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "feed.config.json"
 OUTPUT = ROOT / "pluginmaster.json"
+EN_OUTPUT = ROOT / "pluginmaster-en.json"
 
 TRAILING_COMMA = re.compile(r",(\s*[}\]])")
 REQUIRED = ("Name", "InternalName", "AssemblyVersion", "DalamudApiLevel",
@@ -118,6 +119,44 @@ def main() -> int:
     print(f"wrote {OUTPUT.name}: {len(out)} plugins, DalamudApiLevel={api_level_wanted}")
     print("\n".join(report))
 
+    if cfg.get("englishFeed"):
+        upstream = {k.lower(): v.rstrip("/").lower() for k, v in cfg.get("upstream", {}).items()}
+        english: list[dict] = []
+        skipped: list[str] = []
+        pinned = {e["InternalName"].lower(): e for e in cfg.get("pinnedEn", [])}
+        for name, entry in chosen.items():
+            want = upstream.get(name.lower())
+            if not want:
+                continue
+            have = (entry.get("RepoUrl") or "").rstrip("/").lower()
+            if have == want:
+                continue  # already the official build
+            if name.lower() in pinned:
+                entry = clean(pinned[name.lower()])
+                entry["Name"] = f'{entry["Name"]} (官方原版)'
+                english.append(entry)
+                continue
+            candidates = [
+                e
+                for src in order
+                for e in by_source.get(src, [])
+                if (e.get("InternalName") or "").lower() == name.lower()
+                and api_level(e) == api_level_wanted
+                and (e.get("RepoUrl") or "").rstrip("/").lower() == want
+            ]
+            if not candidates:
+                skipped.append(name)
+                continue
+            best = max(candidates, key=lambda e: tuple(int(x) for x in str(e["AssemblyVersion"]).split(".") if x.isdigit()))
+            best = clean(best)
+            best["Name"] = f'{best["Name"]} (官方原版)'
+            english.append(best)
+        english.sort(key=lambda e: (e.get("Name") or "").casefold())
+        EN_OUTPUT.write_text(json.dumps(english, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"wrote {EN_OUTPUT.name}: {len(english)} official builds "
+              f"({', '.join(e['InternalName'] for e in english)})")
+        if skipped:
+            print(f"  no official build in any configured source: {', '.join(skipped)}")
     if missing:
         print(f"\nMISSING ({len(missing)}): " + ", ".join(missing), file=sys.stderr)
         return 1

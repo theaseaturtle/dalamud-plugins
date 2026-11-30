@@ -30,12 +30,12 @@ jobs:
 
       - name: Commit changes
         run: |
-          if git diff --quiet -- pluginmaster.json; then
+          if git diff --quiet -- pluginmaster.json pluginmaster-en.json; then
             echo "no version changes"
             exit 0
           fi
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
-          git add pluginmaster.json
+          git add pluginmaster.json pluginmaster-en.json
           git commit -m "chore: refresh plugin entries from upstream feeds"
           git push
