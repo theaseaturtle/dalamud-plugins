@@ -19,10 +19,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "feed.config.json"
 OUTPUT = ROOT / "pluginmaster.json"
+EN_OUTPUT = ROOT / "pluginmaster-en.json"
 
 TRAILING_COMMA = re.compile(r",(\s*[}\]])")
 REQUIRED = ("Name", "InternalName", "AssemblyVersion", "DalamudApiLevel",
             "DownloadLinkInstall", "DownloadLinkUpdate")
+# Fields that upstream feeds bump continuously; keeping them would commit every run.
+VOLATILE = ("DownloadCount",)
+
+
+def clean(entry: dict) -> dict:
+    return {k: v for k, v in entry.items() if k not in VOLATILE}
 
 
 def fetch(url: str, attempts: int = 3) -> bytes | None:
@@ -76,7 +83,7 @@ def main() -> int:
 
     order = [s["name"] for s in sources]
     chosen: dict[str, dict] = {
-        e["InternalName"]: e for e in cfg.get("pinned", [])
+        e["InternalName"]: clean(e) for e in cfg.get("pinned", [])
         if api_level(e) == api_level_wanted
     }
     missing: list[str] = []
@@ -103,7 +110,7 @@ def main() -> int:
         if bad:
             missing.append(f"{name} (missing {','.join(bad)} in {src})")
             continue
-        chosen[name] = entry
+        chosen[name] = clean(entry)
         report.append(f"  {name:22} {entry['AssemblyVersion']:>14}  <- {src}")
 
     out = sorted(chosen.values(), key=lambda e: (e.get("Name") or "").casefold())
@@ -111,6 +118,7 @@ def main() -> int:
 
     print(f"wrote {OUTPUT.name}: {len(out)} plugins, DalamudApiLevel={api_level_wanted}")
     print("\n".join(report))
+            english.append(clean(best))
     if missing:
         print(f"\nMISSING ({len(missing)}): " + ", ".join(missing), file=sys.stderr)
         return 1

@@ -1,5 +1,25 @@
 {
   "apiLevel": 15,
+  "englishFeed": true,
+  "upstream": {
+    "AntiAfkKick-Dalamud": "https://github.com/NightmareXIV/AntiAfkKick",
+    "Artisan": "https://github.com/PunishXIV/Artisan",
+    "AutoDuty": "https://github.com/erdelf/AutoDuty",
+    "AutoRetainer": "https://github.com/PunishXIV/AutoRetainer",
+    "BOCCHI": "https://github.com/OhKannaDuh/BOCCHI",
+    "BossModReborn": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
+    "GatherBuddyReborn": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
+    "ICE": "https://github.com/LeontopodiumNivale14/Ices-Cosmic-Exploration",
+    "LazyLoot": "https://github.com/PunishXIV/LazyLoot",
+    "Lifestream": "https://github.com/NightmareXIV/Lifestream",
+    "Questionable": "https://github.com/PunishXIV/Questionable",
+    "RotationSolver": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
+    "SkipCutscene": "https://github.com/a08381/Dalamud.SkipCutscene",
+    "TextAdvance": "https://github.com/NightmareXIV/TextAdvance",
+    "vnavmesh": "https://github.com/awgil/ffxiv_navmesh",
+    "YesAlready": "https://github.com/PunishXIV/YesAlready",
+    "WondrousTailsSolver": "https://github.com/MidoriKami/EzWondrousTails"
+  },
   "sources": [
     {
       "name": "atmoomen",

@@ -23,7 +23,8 @@
 | `feed.config.json` | 源列表、要收录的 `InternalName`、每个插件的首选源、`pinned` 手工条目 |
 | `scripts/build_feed.py` | 抓取全部源 → 按 `DalamudApiLevel` 过滤 → 按 `pick` 优先级选条目 → 写出 `pluginmaster.json` |
 | `.github/workflows/update-feed.yml` | 每 6 小时 + 手动触发，有变化才提交 |
-| `pluginmaster.json` | 生成物，Dalamud 实际读取的文件 |
+| `pluginmaster.json` | 生成物，Dalamud 实际读取的文件（汉化/CN 版为主） |
+| `pluginmaster-en.json` | 生成物，同一批插件里**官方原版**条目；只有"原版与你的选择不同"时才出现 |
 
 ## 规则
 
@@ -42,6 +43,17 @@ python3 scripts/build_feed.py
 ```
 
 输出会列出每个插件最终选中的版本和来源；有插件在所有源里都找不到时退出码为 1，但仍然写出文件。
+
+## 汉化版 / 官方原版怎么切换
+
+同一个插件在 Dalamud 里的身份是 `InternalName`，安装目录、配置、profile 都绑在它上面，所以**两个版本不能同时存在**，只能二选一。能"选"的实现方式是：把官方原版放进**另一个库文件**，两个库都启用后列表里会出现两行同名条目，装哪一行就算哪个。
+
+- 主库：`.../main/pluginmaster.json`（CN / 汉化构建）
+- 原版库：`.../main/pluginmaster-en.json`（官方构建）
+
+切换不需要先卸载：点另一行的 Install 即可，插件配置保留（同 `InternalName`）。版本号大小不影响跨库安装，汉化版故意用了 `4.0.5.27000` 这种膨胀版本号也不会挡住原版。
+
+目前原版库只能给出上游确实发布过的条目：`AntiAfkKick`、`Artisan`、`GatherBuddyReborn`、`TextAdvance`、`YesAlready`。`ICE`、`SkipCutscene`、`BOCCHI`、`天书概率助手` 的上游没有可用的插件源条目（后两者甚至连可下载 release 都没有），这些只能保持单一版本。
 
 ## 限制
 
