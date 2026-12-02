@@ -78,7 +78,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.13",
+    "AssemblyVersion": "7.5.8.14",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -89,12 +89,12 @@
     ],
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
-    "LastUpdate": "1795925987"
+    "LastUpdate": "1796125621"
   },
   {
     "Name": "Daily Routines（官方中文版）",
     "InternalName": "DailyRoutines",
-    "AssemblyVersion": "2.2.9.0",
+    "AssemblyVersion": "2.3.0.0",
     "Author": "AtmoOmen",
     "Punchline": "帮忙解决一些日常重复性劳动",
     "Description": "海量自动化/易用性游戏系统优化模块合集，帮你从一些无意义的重复性工作中解放出来。",
@@ -110,8 +110,8 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Dalamud-DailyRoutines/DailyRoutines",
     "IconUrl": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/DailyRoutines/main/Resources/icon.png",
-    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.2.9.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.2.9.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.0/latest.zip"
   },
   {
     "Author": "NiGuangOwO",
