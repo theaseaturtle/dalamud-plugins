@@ -94,7 +94,7 @@
   {
     "Name": "Daily Routines（官方中文版）",
     "InternalName": "DailyRoutines",
-    "AssemblyVersion": "2.3.0.0",
+    "AssemblyVersion": "2.3.0.1",
     "Author": "AtmoOmen",
     "Punchline": "帮忙解决一些日常重复性劳动",
     "Description": "海量自动化/易用性游戏系统优化模块合集，帮你从一些无意义的重复性工作中解放出来。",
@@ -110,8 +110,8 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Dalamud-DailyRoutines/DailyRoutines",
     "IconUrl": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/DailyRoutines/main/Resources/icon.png",
-    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.1/latest.zip"
   },
   {
     "Author": "NiGuangOwO",
@@ -131,13 +131,13 @@
     ],
     "InternalName": "DalamudMCP",
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
-    "AssemblyVersion": "1.0.0.62",
+    "AssemblyVersion": "1.0.0.63",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.62/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.62/latest.zip",
-    "LastUpdate": "1795614723"
+    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.63/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.63/latest.zip",
+    "LastUpdate": "1796300661"
   },
   {
     "Author": "Loskh",
@@ -225,7 +225,7 @@
     "Author": "MistyDai",
     "Name": "MissFisher（官方中文版）",
     "InternalName": "MissFisher",
-    "AssemblyVersion": "2.5.3.0",
+    "AssemblyVersion": "2.5.3.1",
     "Description": "准备好启动：能帮你钓鱼王，还能自动出海垂钓、做空岛成就、完成一些宇宙探索任务。\nReady to go: Supports Big Fish, Ocean Fishing, Diadem farming, and automates certain Stellar Missions in Cosmic Exploration.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/BlackCleaverLoli/MissFisher",
@@ -245,7 +245,7 @@
     "IconUrl": "https://raw.githubusercontent.com/BlackCleaverLoli/MissFisher/main/MissFisherIconHq128.jpg",
     "Punchline": "专注于钓鱼。【不包含 24 小时全自动】/ Focus on fishing. [Excludes 24h auto]",
     "AcceptsFeedback": true,
-    "ChangeLog": "# v2.5.3.0\n- 新增：自动，钓法表达式，天气窗口期参数位支持未来段的参数，如 `@（过去 => 现在 >> 未来）`。\n- 优化：自动，前往钓点，提高了功能在出发位置不理想时的行为表现，导航终点在符合预期时才会投递移动。\n- 修复：自动，当处于目标流程模式中，且下一刻是挂起阶段，会错误地提前终止当前正在运行的预设。\n- 修复：自动，前往商店功能有时会选择错误的小水晶。\n- 修复：自动，前往商店功能部分情况下会卡死流程。\n- 修复：界面，部分字符未正常显示为预期字形。\n",
+    "ChangeLog": "# v2.5.3.1\n- 优化：依赖，更新工具依赖。\n\n# v2.5.3.0\n- 新增：自动，钓法表达式，天气窗口期参数位支持未来段的参数，如 `@（过去 => 现在 >> 未来）`。\n- 优化：自动，前往钓点，提高了功能在出发位置不理想时的行为表现，导航终点在符合预期时才会投递移动。\n- 修复：自动，当处于目标流程模式中，且下一刻是挂起阶段，会错误地提前终止当前正在运行的预设。\n- 修复：自动，前往商店功能有时会选择错误的小水晶。\n- 修复：自动，前往商店功能部分情况下会卡死流程。\n- 修复：界面，部分字符未正常显示为预期字形。\n",
     "DownloadLinkInstall": "https://github.com/BlackCleaverLoli/MissFisher/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/BlackCleaverLoli/MissFisher/releases/latest/download/latest.zip"
   },
@@ -366,7 +366,7 @@
     "Name": "自动狩猎跟车（官方中文版）",
     "InternalName": "AutomaticHunting",
     "Description": "自动狩猎跟车 - 监听车头Flag，自动导航到狩猎目标",
-    "AssemblyVersion": "2.4.6.3",
+    "AssemblyVersion": "2.4.7.1",
     "RepoUrl": "https://github.com/Whswa-river/River",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -375,8 +375,8 @@
       "自动跟车"
     ],
     "IconUrl": "https://raw.githubusercontent.com/Whswa-river/River/main/AutomaticHunting/icon.png",
-    "DownloadLinkInstall": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.6.3/AutomaticHunting.zip",
-    "DownloadLinkTesting": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.6.3/AutomaticHunting.zip",
-    "DownloadLinkUpdate": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.6.3/AutomaticHunting.zip"
+    "DownloadLinkInstall": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.7.1/AutomaticHunting.zip",
+    "DownloadLinkTesting": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.7.1/AutomaticHunting.zip",
+    "DownloadLinkUpdate": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-2.4.7.1/AutomaticHunting.zip"
   }
 ]
