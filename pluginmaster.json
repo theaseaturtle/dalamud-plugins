@@ -94,7 +94,7 @@
   {
     "Name": "Daily Routines（官方中文版）",
     "InternalName": "DailyRoutines",
-    "AssemblyVersion": "2.3.0.1",
+    "AssemblyVersion": "2.3.1.1",
     "Author": "AtmoOmen",
     "Punchline": "帮忙解决一些日常重复性劳动",
     "Description": "海量自动化/易用性游戏系统优化模块合集，帮你从一些无意义的重复性工作中解放出来。",
@@ -110,8 +110,8 @@
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/Dalamud-DailyRoutines/DailyRoutines",
     "IconUrl": "https://raw.githubusercontent.com/Dalamud-DailyRoutines/DailyRoutines/main/Resources/icon.png",
-    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.0.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.1.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Dalamud-DailyRoutines/DailyRoutines/releases/download/2.3.1.1/latest.zip"
   },
   {
     "Author": "NiGuangOwO",
