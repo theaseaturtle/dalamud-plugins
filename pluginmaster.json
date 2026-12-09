@@ -161,7 +161,7 @@
   {
     "Name": "GatherBuddy Reborn（汉化版）",
     "InternalName": "GatherBuddyReborn",
-    "AssemblyVersion": "7.5.8.401",
+    "AssemblyVersion": "7.5.8.1501",
     "Author": "The Combat Reborn Team, AtmoOmen (本地化及国服适配)",
     "Punchline": "GatherBuddy 自动采集版",
     "Description": "GatherBuddy 自动采集版，需要安装并启用 vnavmesh 用于寻路。",
@@ -176,8 +176,8 @@
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/AtmoOmen/GatherBuddyReborn",
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/GBR_Icon.png",
-    "DownloadLinkInstall": "https://github.com/AtmoOmen/GatherBuddyReborn/releases/download/7.5.8.401/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/AtmoOmen/GatherBuddyReborn/releases/download/7.5.8.401/latest.zip"
+    "DownloadLinkInstall": "https://github.com/AtmoOmen/GatherBuddyReborn/releases/download/7.5.8.1501/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/AtmoOmen/GatherBuddyReborn/releases/download/7.5.8.1501/latest.zip"
   },
   {
     "Author": "Ice, QiongHHHZZZ(汉化&适配)",
