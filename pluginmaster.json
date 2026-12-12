@@ -21,7 +21,7 @@
     "Author": "Taurenkey (Puni.sh), QiongHHHZZZ(汉化&适配)",
     "Name": "Artisan（汉化版）",
     "InternalName": "Artisan",
-    "AssemblyVersion": "5.0.1.0",
+    "AssemblyVersion": "5.0.2.0",
     "Description": "一体化制作插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/QiongHHHZZZ/Artisan",
@@ -33,8 +33,8 @@
     "IconUrl": "https://raw.githubusercontent.com/QiongHHHZZZ/DalamudPlugins/main/icons/artisan.png",
     "Punchline": "一个“简单”的制作插件。",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.1.0/Artisan.zip",
-    "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.1.0/Artisan.zip"
+    "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.2.0/Artisan.zip",
+    "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.2.0/Artisan.zip"
   },
   {
     "Author": "Faye / NiGuangOwO (适配&优化) / Ookura-Risona (汉化)",
@@ -131,13 +131,13 @@
     ],
     "InternalName": "DalamudMCP",
     "RepoUrl": "https://github.com/NiGuangOwO/DalamudMCP",
-    "AssemblyVersion": "1.0.0.67",
+    "AssemblyVersion": "1.0.0.68",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/NiGuangOwO/DalamudMCP/main/src/DalamudMCP/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.67/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.67/latest.zip",
-    "LastUpdate": "1796915891"
+    "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudMCP/releases/download/v1.0.0.68/latest.zip",
+    "LastUpdate": "1796990758"
   },
   {
     "Author": "Loskh",
