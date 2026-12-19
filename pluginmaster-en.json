@@ -180,12 +180,11 @@
     "Punchline": "Don't fail at raid mechanics anymore",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.21/latest.zip",
-    "AssemblyVersion": "7.5.8.21",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.21/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.22/latest.zip",
+    "AssemblyVersion": "7.5.8.22",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.22/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/BossmodReborn/releases/download/7.5.8.17/latest.zip",
-    "TestingAssemblyVersion": "7.5.8.17",
-    "Changelog": "## What's Changed\r\n* Added NAUR strat support to The Epic of Alexander Ultimate, added crowdin support by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1426\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/BossmodReborn/pull/1427\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/BossmodReborn/compare/7.5.8.19...7.5.8.21"
+    "TestingAssemblyVersion": "7.5.8.17"
   },
   {
     "Author": "The Combat Reborn Team",
