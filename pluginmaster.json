@@ -18,25 +18,6 @@
     "DownloadLinkUpdate": "https://meowrs.com/https://github.com/MeowZWR/AntiAfkKick/releases/download/2.1.0.12-cn/antiafkkick-dalamud.zip"
   },
   {
-    "Author": "Taurenkey (Puni.sh), QiongHHHZZZ(汉化&适配)",
-    "Name": "Artisan（汉化版）",
-    "InternalName": "Artisan",
-    "AssemblyVersion": "5.0.2.0",
-    "Description": "一体化制作插件。",
-    "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/QiongHHHZZZ/Artisan",
-    "Tags": [
-      "crafting"
-    ],
-    "DalamudApiLevel": 15,
-    "LoadPriority": 0,
-    "IconUrl": "https://raw.githubusercontent.com/QiongHHHZZZ/DalamudPlugins/main/icons/artisan.png",
-    "Punchline": "一个“简单”的制作插件。",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.2.0/Artisan.zip",
-    "DownloadLinkUpdate": "https://github.com/QiongHHHZZZ/Artisan/releases/download/v5.0.2.0/Artisan.zip"
-  },
-  {
     "Author": "Faye / NiGuangOwO (适配&优化) / Ookura-Risona (汉化)",
     "Name": "Better Occult Crescent & Chest Helper Interface（汉化版）",
     "Punchline": "BOCCHI 可以帮助您更加顺利地体验新月岛 (在线安装Only)",
@@ -323,7 +304,7 @@
     "Name": "自动狩猎跟车（官方中文版）",
     "InternalName": "AutomaticHunting",
     "Description": "自动狩猎跟车 - 监听车头Flag，自动导航到狩猎目标",
-    "AssemblyVersion": "4.0.0.0",
+    "AssemblyVersion": "4.0.1.0",
     "RepoUrl": "https://github.com/Whswa-river/River",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -332,8 +313,8 @@
       "自动跟车"
     ],
     "IconUrl": "https://raw.githubusercontent.com/Whswa-river/River/main/AutomaticHunting/icon.png",
-    "DownloadLinkInstall": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.0.0/AutomaticHunting.zip",
-    "DownloadLinkTesting": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.0.0/AutomaticHunting.zip",
-    "DownloadLinkUpdate": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.0.0/AutomaticHunting.zip"
+    "DownloadLinkInstall": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.1.0/AutomaticHunting.zip",
+    "DownloadLinkTesting": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.1.0/AutomaticHunting.zip",
+    "DownloadLinkUpdate": "https://github.com/Whswa-river/River/releases/download/AutomaticHunting-4.0.1.0/AutomaticHunting.zip"
   }
 ]
