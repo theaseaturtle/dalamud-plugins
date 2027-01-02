@@ -44,8 +44,8 @@
     "Author": "XeldarAlz",
     "Name": "Auto FATE Grind（官方原版）",
     "InternalName": "AutoFateGrind",
-    "AssemblyVersion": "2.27.2.0",
-    "TestingAssemblyVersion": "2.27.2.0",
+    "AssemblyVersion": "2.27.3.0",
+    "TestingAssemblyVersion": "2.27.3.0",
     "Description": "Farms FATEs for you: tick the zones, and the plugin teleports in, finds active FATEs, and runs them in a loop until your target is met.",
     "Punchline": "FATEs, farmed for you.",
     "RepoUrl": "https://github.com/XeldarAlz/FFXIV-AutoFATEGrind",
@@ -62,14 +62,14 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://grindless.pages.dev/icons/AutoFateGrind.png",
-    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.2.0/latest.zip",
-    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.2.0/latest.zip",
+    "DownloadLinkInstall": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.3.0/latest.zip",
+    "DownloadLinkUpdate": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.3.0/latest.zip",
+    "DownloadLinkTesting": "https://grindless.pages.dev/plugins/AutoFateGrind/2.27.3.0/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
-    "LastUpdate": "1798758364",
+    "LastUpdate": "1798833777",
     "TestingDalamudApiLevel": 15,
-    "Changelog": "Fixed your character hovering above a FATE without landing, for example beside a ledge. It now picks a spot where it can land."
+    "Changelog": "Fixed runs hanging on the question whether to use an Aetheryte Ticket: the ticket is kept and the teleport is paid in gil.\nInternal groundwork. Nothing changes in how you use the plugin."
   },
   {
     "Author": "erdelf, Herculezz",
@@ -219,12 +219,12 @@
     "Punchline": "Simplify Gathering and Fishing to the extreme.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
-    "AssemblyVersion": "7.5.8.40",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.40/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.41/latest.zip",
+    "AssemblyVersion": "7.5.8.41",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.41/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/releases/download/7.5.8.24/latest.zip",
     "TestingAssemblyVersion": "7.5.8.24",
-    "Changelog": "## What's Changed\r\n* Fixes for vendor navigation by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/726\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.39...7.5.8.40"
+    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/727\r\n* Fix pathing issues with complex meshes by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/pull/728\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/GatherBuddyReborn/compare/7.5.8.40...7.5.8.41"
   },
   {
     "Author": "Taurenkey, Gid, NightmareXIV",
